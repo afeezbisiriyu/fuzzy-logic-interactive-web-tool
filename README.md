@@ -101,3 +101,5 @@ A score of 100% means a perfect match; anything lower is colour-coded (high / me
 Fuzzy Logic Interactive turns an abstract, formula-heavy topic into something a learner can poke at, break, and understand through direct feedback - without ever needing to read a definition first. By pairing a step-by-step, explanation-driven interface with a measured pre/post quiz, the tool doesn't just teach fuzzy matching, it produces evidence of whether the teaching actually worked. That combination of interactivity, transparency, and built-in evaluation is what ties the project back to its purpose whether explanation-driven interactive tools genuinely improve comprehension over static alternatives.
 
 ## THANK YOU
+
+**Live demo:** [Try the fuzzy logic learning tool](https://afeezbisiriyu.github.io/fuzzy-logic-interactive-web-tool/)
